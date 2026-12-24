@@ -114,22 +114,7 @@
 
 ## Achievements
 
-<div align="center">
-
-<table align="center" width="100%"><tr>
-<td width="200" align="center" valign="middle"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/trophy-3d.svg" width="180" alt="5x National Hackathon Winner trophy" /></td>
-<td align="left" valign="middle">
-<b>5× National Hackathon Winner</b><br/>
-<b>Team DYNAMITE Lead</b> — led the team to <b>30+ hackathon finals</b> and <b>5 national wins</b><br/>
-<sub>Statathon · CSIC Top 4 · MP Hyderabad · CYBERHACKATHON · SUVIDHA</sub>
-</td>
-</tr></table>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/achievements-premium.svg" width="100%" alt="Hackathon wins and competitive programming achievements" />
-
-</div>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/awards-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/awards.svg" width="100%" alt="Team DYNAMITE: 5 wins, 30+ finals. Five gold trophies on one shelf. KHACK, Winner. Fintech track, with Kanakku. Out of 3,000 teams. Trophy: a large rupee coin on a plinth. Statathon, Runner-up. AICTE and MoSPI, Govt of India. ₹1 lakh grant, 8,000+ projects. Trophy: a rising bar chart. CSIC 1.0, 4th in India. DSCI and MeitY, Govt of India. ₹50,000, 5,000+ entries. Trophy: a shield with a keyhole. Hack-A-Thon 1.0, 2nd place. St. Peter&#x27;s Engg. College, Hyderabad. ₹30,000, 2,000+ entries. Trophy: a pair of code brackets. HackSetu 1.0, 2nd place. Amity University, MP. ₹20,000, 1,000+ entries. Trophy: a suspension bridge. Finals: CYBERHACKATHON v4, Top 20 of 800+; SUVIDHA 2026, Top 50." /></picture>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
