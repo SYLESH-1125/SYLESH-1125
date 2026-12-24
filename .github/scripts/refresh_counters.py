@@ -7,6 +7,7 @@ from pathlib import Path
 
 USER = "SYLESH-1125"
 PANELS = [Path("assets/term.svg"), Path("assets/term-phone.svg")]
+ADVANCE = 1200  # width of one character in the units of the letter shapes
 
 
 def fetch(url, **headers):
@@ -30,8 +31,14 @@ def followers():
 
 
 def fill(svg, name, value, path):
-    # the number is the whole content of <text id="views"> and <text id="followers">
-    svg, changed = re.subn(rf'(<text id="{name}"[^>]*>)[\d,]+(?=</text>)', rf"\g<1>{int(value):,}", svg)
+    # <g id="views"> and <g id="followers"> hold one shape per digit, counted back from the right edge
+    digits = f"{int(value):,}"
+    shapes = "".join(
+        f'<use href="#g6{ord(d):x}" x="{(i - len(digits)) * ADVANCE}"/>' for i, d in enumerate(digits)
+    )
+    svg, changed = re.subn(
+        rf'(<g id="{name}" data-value=")\d+("[^>]*>)(?:<use [^>]*/>)+(?=</g>)', rf"\g<1>{int(value)}\g<2>{shapes}", svg
+    )
     if changed != 1:
         raise SystemExit(f"expected one {name} number in {path}, found {changed}")
     return svg
