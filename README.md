@@ -55,29 +55,12 @@
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
 <br/>
 
-<!-- ░░░░░░░░░░░░░░░░░░  5 · SKILL CARDS  ░░░░░░░░░░░░░░░░░░ -->
+<!-- ░░░░░░░░░░░░░░░░░░  5 · SKILLS  ░░░░░░░░░░░░░░░░░░ -->
 <a id="skills"></a>
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/headers/skills.svg" width="100%" alt="" />
 
-<p align="center">
-  <i>Production-grade tools for production-grade systems.</i>
-</p>
+## Skills
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skill-icons-labeled.svg" width="100%" alt="Tech stack with icon names" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/clone-about-typing.svg" alt="Terminal animation: whoami, cat about.py, git status, deploy scripts across my real projects" />
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/clone-tech-cards.svg" width="100%" alt="Six premium skill cards — Backend, Frontend, AI and Machine Learning, Databases, Cloud and DevOps, Programming Languages — each with tools, years, project count, and mastery level" />
-
-</div>
+<a href="https://github.com/SYLESH-1125?tab=repositories"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skills-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skills.svg" width="100%" alt="Skills drawn as a black and gold circuit board. Languages: Python, C++, Java, JavaScript, TypeScript, SQL, Dart. Databases: PostgreSQL, MongoDB, MySQL, Firebase, Supabase, Redis, Neo4j. Backend &amp; Frontend: FastAPI, Node.js, Express.js, REST APIs, React.js, Next.js, Flutter, React Native. Agentic AI &amp; GenAI: LangChain, LangGraph, DeepAgents, Multi-Agent Systems, RAG, LLMs, SLMs, Prompt Engineering, LiteLLM, Model Routing, Langfuse, LLM-as-a-Judge, LLMOps, Microsoft AI Foundry. ML, DL &amp; CV: PyTorch, Transformers, BERT, XGBoost, Isolation Forest, DBSCAN, SHAP, LayoutLMv3, OCR, OpenCV." /></picture></a>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
