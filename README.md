@@ -58,26 +58,6 @@
 <picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone-dark.svg"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-light.svg" width="100%" alt="A Python session. Sylesh Pavendan, full-stack and agentic AI developer. Started with college projects, now building AI solutions for government ministries, real-world use and national hackathons. B.E. CSE at Chennai Institute of Technology, CGPA 9.1/10. Agentic AI and DevOps intern at Cognizant, April to September 2026. LeetCode Knight, 1000+ solved, top 4.39%. Leads Team DYNAMITE, 30+ hackathon finals, 5 wins including Statathon, CSIC and MP Hyderabad. Prize money: MoSPI 1 lakh rupees, CSIC 50 thousand rupees. me.give_up() raises an error: did you mean rise_up? me.rise_up() prints: Trial. Error. Fail. Bounce back. Win."></picture>
 
 <br/>
-
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/headers/experience.svg" width="100%" alt="" />
-
-<div align="left">
-
-<p><strong style="color:#D4AF37">Cognizant Technology Solutions</strong><br/>
-<em>Agentic AI &amp; DevOps Intern</em> · Apr 2026 – Sep 2026</p>
-<p>Building scalable Agentic AI applications using SLMs, DeepAgents, and LLM orchestration for DevOps pipelines; designing automation agents that improved deployment reliability and cut operational overhead.</p>
-
-<p><strong style="color:#D4AF37">Reach Skyline</strong><br/>
-<em>Full-Stack &amp; AI Engineer Intern</em> · Nov 2025 – Dec 2025</p>
-<p>Delivered a full-stack business platform integrating React/Node services with AI/ML models for data-driven operational decisions; architected scalable APIs and frontends across core business modules.</p>
-
-<p><strong style="color:#D4AF37">BetShow Technologies</strong><br/>
-<em>Full-Stack App &amp; Web Developer</em> · Nov 2024 – Jun 2025</p>
-<p>Designed and built a hospital management system (Flutter + React) for Apollo Hospitals POC — streamlining patient flow, appointment booking, and real-time tracking for patients, doctors, and staff.</p>
-
-</div>
-
-<br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
 <br/>
 
