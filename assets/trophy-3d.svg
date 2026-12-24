@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300" width="280" height="300" fill="none" role="img" aria-label="3x National Hackathon Winner trophy">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 300" width="280" height="300" fill="none" role="img" aria-label="5x National Hackathon Winner trophy">
   <defs>
     <linearGradient id="trophyCup" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#7A5A1E"/><stop offset="50%" stop-color="#F3E6C4"/><stop offset="100%" stop-color="#7A5A1E"/>
@@ -17,7 +17,7 @@
     <path d="M208 52 C252 56 252 118 194 118" fill="none" stroke="url(#trophyCup)" stroke-width="12" stroke-linecap="round"/>
     <path d="M72 44 H208 V82 A68 68 0 0 1 72 82 Z" fill="url(#trophyCup)" stroke="#6B5220"/>
     <rect x="64" y="32" width="152" height="16" rx="8" fill="url(#trophyBase)" stroke="#6B5220"/>
-    <text x="140" y="92" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="28" font-weight="800" fill="#2A2010">3x</text>
+    <text x="140" y="92" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="28" font-weight="800" fill="#2A2010">5x</text>
     <text x="140" y="254" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#EAD9A0">WINNER</text>
   </g>
 </svg>

@@ -18,50 +18,28 @@
 <img src="assets/hero-name.svg" width="100%" alt="Sylesh Pavendan. Full-stack, agentic AI, Team DYNAMITE" />
 </a>
 
+<!-- Set width only on this image: width plus height makes GitHub paint a grey box behind it. -->
 <p align="center">
-  <a href="https://github.com/SYLESH-1125" aria-label="GitHub profile">
-    <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/clone-github-icon.svg" width="140" height="140" alt="GitHub @SYLESH-1125 — color-pulsing brand identifier" />
-  </a>
+<a href="https://github.com/SYLESH-1125"><img src="assets/github-claude.svg" width="190" alt="GitHub mark set inside the Claude spark" /></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&pause=1000&color=D4AF37&center=true&vCenter=true&width=920&height=44&lines=Agentic+AI+Developer+%C2%B7+Building+for+Govt+of+India;4+Ministries+%C2%B7+35%2B+Projects+%C2%B7+Agentic+AI+%26+Cloud;3%C3%97+Hackathon+Winner+%C2%B7+25%2B+Finalist;LeetCode+Knight+%E2%80%94+Top+4.39%25+Globally" alt="Animated rotating subtitle" />
+<p align="center">
+<img src="assets/flow.svg" width="100%" alt="5x hack winner. Cognizant intern. Azure and AWS AI and cloud certified. 2x Government of India funded. LeetCode Knight." />
+</p>
 
-<br/><br/>
-
-<table align="center"><tr>
-<td align="center"><a href="mailto:sylesh1125@gmail.com"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/get-in-touch.svg" alt="Email" /></a></td>
-<td align="center"><a href="https://github.com/SYLESH-1125?tab=repositories"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/view-projects.svg" alt="Projects" /></a></td>
-<td align="center"><a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/linkedin-connect.svg" alt="LinkedIn" /></a></td>
-</tr></table>
-
-<br/><br/>
-
-<table align="center"><tr>
-<td align="center"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/profile-views.svg" alt="Profile views" /></td>
-<td align="center"><a href="https://github.com/SYLESH-1125?tab=followers"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/followers.svg" alt="GitHub followers" /></a></td>
-<td align="center"><a href="https://github.com/SYLESH-1125?tab=stars"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/total-stars.svg" alt="Total stars" /></a></td>
-</tr></table>
-
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/highlights-strip.svg" width="100%" alt="Highlights — Govt of India projects, 4 ministries, 35+ builds, Agentic AI and Cloud" />
-
-</div>
-
+<p align="center">
+<a href="mailto:sylesh1125@gmail.com"><img src="assets/links/email.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/"><img src="assets/links/linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/SYLESH_/"><img src="assets/links/leetcode.svg" alt="LeetCode" /></a>
 <br/>
-<div align="center">
-<table align="center"><tr>
-<td align="center"><a href="#about"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/about-section.svg" alt="About" /></a></td>
-<td align="center"><a href="#about"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/experience-timeline.svg" alt="Experience" /></a></td>
-<td align="center"><a href="#tech-stack"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/tech-stack.svg" alt="Tech Stack" /></a></td>
-<td align="center"><a href="#skills"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/skills-cards.svg" alt="Skills" /></a></td>
-</tr><tr>
-<td align="center"><a href="#achievements"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/achievements-wins.svg" alt="Achievements" /></a></td>
-<td align="center"><a href="#analytics"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/analytics-dashboard.svg" alt="Analytics" /></a></td>
-<td align="center"><a href="#projects"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/projects-featured.svg" alt="Projects" /></a></td>
-<td align="center"><a href="#connect"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/connect-footer.svg" alt="Connect" /></a></td>
-</tr></table>
+<img src="assets/counters/profile-views.svg" alt="Profile views" />
+<a href="https://github.com/SYLESH-1125?tab=followers"><img src="assets/counters/followers.svg" alt="Followers" /></a>
+<a href="https://github.com/SYLESH-1125?tab=repositories"><img src="assets/counters/projects.svg" alt="35+ projects" /></a>
+</p>
+
+<!-- Counts each visit; .github/workflows/profile-views.yml copies the total into the badge above. -->
+<img src="https://komarev.com/ghpvc/?username=SYLESH-1125&style=pixel" alt="" />
+
 </div>
 
 <br/>
@@ -282,9 +260,9 @@ A 3D-printable model of my contribution history, built by the official <code>gh-
 <div align="center">
 
 <table align="center" width="100%"><tr>
-<td width="200" align="center" valign="middle"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/trophy-3d.svg" width="180" alt="3x National Hackathon Winner trophy" /></td>
+<td width="200" align="center" valign="middle"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/trophy-3d.svg" width="180" alt="5x National Hackathon Winner trophy" /></td>
 <td align="left" valign="middle">
-<b>4× National Hackathon Winner</b><br/>
+<b>5× National Hackathon Winner</b><br/>
 <b>Team DYNAMITE Lead</b> — led the team to <b>30+ hackathon finals</b> and <b>6 national wins</b><br/>
 <sub>Statathon · CSIC Top 4 · MP Hyderabad · CYBERHACKATHON · SUVIDHA</sub>
 </td>

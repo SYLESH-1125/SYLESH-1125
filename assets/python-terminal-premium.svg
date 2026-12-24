@@ -47,7 +47,7 @@
     <g clip-path="url(#c4)"><text x="30" y="166">    currently = <tspan fill="#8FD19E">"Agentic AI &amp; Cloud @ Cognizant"</tspan></text></g>
     <g clip-path="url(#c5)"><text x="30" y="190">    team = <tspan fill="#8FD19E">"Team DYNAMITE Lead · 30+ finals · 6 wins"</tspan></text></g>
     <g clip-path="url(#c6)"><text x="30" y="214">    leetcode = <tspan fill="#8FD19E">"Knight · 1000+ solved · Top 4.39%"</tspan></text></g>
-    <g clip-path="url(#c7)"><text x="30" y="238">    wins = <tspan fill="#8FD19E">"3x Winner · MOSPI &#8377;1L · CSIC &#8377;50K"</tspan></text></g>
+    <g clip-path="url(#c7)"><text x="30" y="238">    wins = <tspan fill="#8FD19E">"5x Winner · MOSPI &#8377;1L · CSIC &#8377;50K"</tspan></text></g>
     <g clip-path="url(#c8)"><text x="30" y="266">    <tspan fill="#E8A33D">def</tspan> <tspan fill="#D4AF37">__init__</tspan>(self):</text></g>
     <g clip-path="url(#c9)"><text x="30" y="290">        self.motto = <tspan fill="#8FD19E">"Trial. Error. Fail. Bounce back. Win."</tspan></text></g>
     <g clip-path="url(#c10)"><text x="30" y="314">    <tspan fill="#E8A33D">def</tspan> <tspan fill="#D4AF37">philosophy</tspan>(self): <tspan fill="#E8A33D">return</tspan> self.motto</text></g>
