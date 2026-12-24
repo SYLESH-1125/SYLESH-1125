@@ -1,4 +1,4 @@
-"""Write the current profile view and follower counts into the terminal block in README.md."""
+"""Write the current profile view and follower counts into the terminal panel images."""
 import json
 import os
 import re
@@ -6,6 +6,7 @@ import urllib.request
 from pathlib import Path
 
 USER = "SYLESH-1125"
+PANELS = [Path("assets/term.svg"), Path("assets/term-phone.svg")]
 
 
 def fetch(url, **headers):
@@ -28,17 +29,19 @@ def followers():
     return str(json.loads(fetch(f"https://api.github.com/users/{USER}", **auth))["followers"])
 
 
-def write(name, value):
-    path = Path("README.md")
-    text = path.read_bytes().decode("utf-8")
-    # a line such as "  232 views" or "   34 <a href=...>followers</a>"
-    line = re.compile(rf"^ *[\d,]+ (?=(?:<a [^>]*>)?{name}(?:</a>)?\r?$)", re.M)
-    text, changed = line.subn(f"{value:>5} ", text)
+def fill(svg, name, value, path):
+    # the number is the whole content of <text id="views"> and <text id="followers">
+    svg, changed = re.subn(rf'(<text id="{name}"[^>]*>)[\d,]+(?=</text>)', rf"\g<1>{int(value):,}", svg)
     if changed != 1:
-        raise SystemExit(f"expected one {name} line in {path}, found {changed}")
-    path.write_bytes(text.encode("utf-8"))
-    print(f"{name}: {value}")
+        raise SystemExit(f"expected one {name} number in {path}, found {changed}")
+    return svg
 
 
-write("views", views())
-write("followers", followers())
+counts = {"views": views(), "followers": followers()}
+panels = {path: path.read_bytes().decode("utf-8") for path in PANELS}
+for path in panels:
+    for name, value in counts.items():
+        panels[path] = fill(panels[path], name, value, path)
+for path, svg in panels.items():  # only written once every number was found
+    path.write_bytes(svg.encode("utf-8"))
+print(counts)

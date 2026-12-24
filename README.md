@@ -25,14 +25,7 @@
 
 </div>
 
-<pre>
-<b>$ whoami</b>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/typing-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/typing-light.svg" width="100%" align="top" alt="5x hack winner. Cognizant intern. Azure and AWS AI and cloud certified. 2 times Government of India funded. LeetCode Knight."></picture>
-<b>$ netstat -s</b>
-  266 views
-   34 <a href="https://github.com/SYLESH-1125?tab=followers">followers</a>
-  35+ <a href="https://github.com/SYLESH-1125?tab=repositories">projects</a>
-</pre>
+<a href="https://github.com/SYLESH-1125?tab=repositories"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/term-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/term.svg" width="100%" alt="Terminal. whoami: 5x hack winner, Cognizant intern, Azure and AWS AI and cloud certified, 2 times Government of India funded, LeetCode Knight. stats: live profile views, followers and projects." /></picture></a>
 
 <p align="center">
 <a href="mailto:sylesh1125@gmail.com"><img src="assets/keys/email.svg" alt="Email" /></a>
@@ -40,7 +33,7 @@
 <a href="https://leetcode.com/u/SYLESH_/"><img src="assets/keys/leetcode.svg" alt="LeetCode" /></a>
 </p>
 
-<!-- Counts each visit; .github/workflows/profile-views.yml writes the totals into the block above. -->
+<!-- Counts each visit; .github/workflows/profile-views.yml writes the totals into term.svg and term-phone.svg above. -->
 <img src="https://komarev.com/ghpvc/?username=SYLESH-1125&style=pixel" alt="" />
 
 <br/>
@@ -56,7 +49,7 @@
 
 <a href="https://github.com/SYLESH-1125"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/about-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/about.svg" width="100%" alt="Now cooking, from Chennai, India: BharatStat turns raw datasets into audit-ready reports. Cyber Forensics does tamper-evident logs and anomaly detection. Kanakku gives informal workers one provable income record. Agent Management System turns a Teams message into a build after human approval. 5 hack wins leading Team DYNAMITE, CGPA 9.1/10 in B.E. CSE at CIT, LeetCode Knight in the top 4.39% globally."></picture></a>
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio.svg" width="100%" alt="Python bio. Full-stack and agentic AI developer. B.E. CSE at Chennai Institute of Technology, CGPA 9.1/10. Chennai, India. Agentic AI and DevOps internship at Cognizant. Builds AI for government ministries, hackathons and real-world use. Team DYNAMITE lead, 30+ finals, 5 wins including Statathon, CSIC and MP Hyderabad. Prizes: MOSPI 1 lakh rupees, CSIC 50 thousand rupees. LeetCode Knight, 1000+ solved, top 4.39%. Trial. Error. Fail. Bounce back. Win."></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio.svg" width="100%" alt="Python bio. Full-stack and agentic AI developer. B.E. CSE at Chennai Institute of Technology, CGPA 9.1/10. Chennai, India. Agentic AI and DevOps internship at Cognizant. Builds: 2 government-funded projects, AI for ministries, hackathons and real-world use. Team DYNAMITE lead, 30+ finals, 5 wins including Statathon, CSIC and MP Hyderabad. Prizes: MOSPI 1 lakh rupees, CSIC 50 thousand rupees. LeetCode Knight, 1000+ solved, top 4.39%. Trial. Error. Fail. Bounce back. Win."></picture>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
