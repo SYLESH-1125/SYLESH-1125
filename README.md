@@ -45,7 +45,7 @@
 
 ## About
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/quotes-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/quotes-light.svg" width="100%" alt="Rotating developer quotes, starting with: Localhost loved you. Production will not."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/quotes-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/quotes-light.svg" width="100%" alt="Rotating developer quotes, Avengers lines rewritten for tech, starting with: Big man in a suit of ChatGPT. Take that off, what are you?"></picture>
 
 <a href="https://github.com/SYLESH-1125"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/about-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/about.svg" width="100%" alt="Now cooking, from Chennai, India: BharatStat turns raw datasets into audit-ready reports. Cyber Forensics does tamper-evident logs and anomaly detection. Kanakku gives informal workers one provable income record. Agent Management System turns a Teams message into a build after human approval. 5 hack wins leading Team DYNAMITE, CGPA 9.1/10 in B.E. CSE at CIT, LeetCode Knight in the top 4.39% globally."></picture></a>
 
@@ -61,6 +61,25 @@
 ## Skills
 
 <a href="https://github.com/SYLESH-1125?tab=repositories"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skills-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skills.svg" width="100%" alt="Skills drawn as a black and gold circuit board. Languages: Python, C++, Java, JavaScript, TypeScript, SQL, Dart. Databases: PostgreSQL, MongoDB, MySQL, Firebase, Supabase, Redis, Neo4j. Backend &amp; Frontend: FastAPI, Node.js, Express.js, REST APIs, React.js, Next.js, Flutter, React Native. Agentic AI &amp; GenAI: LangChain, LangGraph, DeepAgents, Multi-Agent Systems, RAG, LLMs, SLMs, Prompt Engineering, LiteLLM, Model Routing, Langfuse, LLM-as-a-Judge, LLMOps, Microsoft AI Foundry. ML, DL &amp; CV: PyTorch, Transformers, BERT, XGBoost, Isolation Forest, DBSCAN, SHAP, LayoutLMv3, OCR, OpenCV." /></picture></a>
+
+<br/>
+<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
+<br/>
+
+<!-- ░░░░░░░░░░░░░░░░░░  5B · SKILL CARDS  ░░░░░░░░░░░░░░░░░░ -->
+<a id="skill-cards"></a>
+
+## Skill Cards
+
+<!-- Set width only on these images: width plus height makes GitHub paint a grey box behind them. -->
+<p align="center">
+<a href="https://github.com/SYLESH-1125/csic-backend"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/cards/agentic.svg" width="412" alt="Agentic AI: LangGraph, LangChain, DeepAgents, Multi-Agent Systems. Used in Cyber Forensics and Agent Management System." /></a>
+<a href="https://github.com/SYLESH-1125/bharatstat"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/cards/rag.svg" width="412" alt="RAG &amp; LLMs: RAG, LLMs, SLMs, Langfuse. Used in BharatStat and Cyber Forensics." /></a>
+<a href="https://github.com/SYLESH-1125/KANAKKU"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/cards/fullstack.svg" width="412" alt="Full-Stack: React.js, Next.js, FastAPI, React Native. Used in BharatStat and Kanakku." /></a>
+<a href="https://github.com/SYLESH-1125/bharatstat"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/cards/databases.svg" width="412" alt="Databases: PostgreSQL, Neo4j, Redis, Supabase. Used in BharatStat and Cyber Forensics." /></a>
+<a href="https://github.com/SYLESH-1125/csic-backend"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/cards/ml.svg" width="412" alt="ML &amp; Vision: PyTorch, Transformers, OCR, SHAP. Used in BharatStat and Cyber Forensics." /></a>
+<a href="https://leetcode.com/u/SYLESH_/"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/cards/dsa.svg" width="412" alt="DSA: C++, Python. LeetCode Knight, 1000+ solved, top 4.39%." /></a>
+</p>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
