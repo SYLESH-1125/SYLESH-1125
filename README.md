@@ -34,7 +34,7 @@
 <a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/">linkedin</a>
 
 <b>$ netstat -s</b>
-  232 views
+  266 views
    34 <a href="https://github.com/SYLESH-1125?tab=followers">followers</a>
   35+ <a href="https://github.com/SYLESH-1125?tab=repositories">projects</a>
 </pre>
