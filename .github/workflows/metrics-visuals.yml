@@ -85,3 +85,46 @@ jobs:
             git pull --rebase origin metrics-output
             git push
           fi
+
+  # Redraws the gold skyline picture in the README from the same calendar.
+  # Runs after the STL job so the two never push to metrics-output at once.
+  skyline-picture:
+    needs: [setup-branch, stl-skylines]
+    if: ${{ !cancelled() && needs.setup-branch.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      YEAR: "2026"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: metrics-output
+          path: out
+
+      - name: Draw the picture
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f from="$YEAR-01-01T00:00:00Z" -f to="$YEAR-12-31T23:59:59Z" -f query='
+            query($login: String!, $from: DateTime!, $to: DateTime!) {
+              user(login: $login) { contributionsCollection(from: $from, to: $to) {
+                contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } } } }
+            }' > calendar.json
+          python3 main/.github/scripts/draw_skyline.py "$YEAR" calendar.json "main/assets/skyline-$YEAR.svg" "out/skyline-$YEAR.svg"
+
+      - name: Commit the picture if changed
+        working-directory: out
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "skyline-$YEAR.svg"
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "Update skyline picture $YEAR"
+            git pull --rebase origin metrics-output
+            git push
+          fi
