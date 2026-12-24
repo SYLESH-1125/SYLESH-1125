@@ -92,7 +92,7 @@
 
 ## Yearly Journey
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/journey-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/journey.svg" width="100%" alt="Yearly journey, from pawn to Knight. 2023, Just Python: A clueless state-board student who knew just Python. Had no clue about biology, so chose computer science. Knew CIT was next and started preparing for a great future. 2024, First internship: Joined CIT for B.E. CSE, then BetShow Technologies. Built a hospital management POC for Apollo Hospitals in Flutter and React. Made early full-stack and AI projects in Python and Java. 2025, Team DYNAMITE: Formed the team and won back-to-back hackathons at MP Hyderabad. Full-Stack and AI intern at Reach Skyline. Taught DSA and LeetCode prep at Internzo. 2026, LeetCode Knight: 1000+ problems solved, top 4.39% globally. Built for 4 government ministries, ₹1.5L+ in grants. Statathon runner-up, CSIC Top 4 and 30+ hackathon finals. Agentic AI and DevOps intern at Cognizant, working on SLMs and DeepAgents. Next: Agentic AI on cloud-native DevOps, then a full-time AI/ML or full-stack role." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/journey-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/journey.svg" width="100%" alt="Yearly journey, from pawn to Knight to King. 2023, Just Python: A clueless state-board student who knew just Python. Had no clue about biology, so chose computer science. Knew CIT was next and started preparing for a great future. 2024, First internship: Joined CIT for B.E. CSE. Scored a 9.65 CGPA that year. Interned at BetShow Technologies. Built a hospital POC for Apollo Hospitals in Flutter and React. Made early full-stack and AI projects. 2025, Team DYNAMITE: Formed the team and won back-to-back hackathons at MP Hyderabad. Full-Stack and AI intern at Reach Skyline. Taught DSA and LeetCode prep at Internzo. 2026, LeetCode Knight: 1000+ problems solved, top 4.39% globally. KHACK fintech track winner out of 3,000 teams. Built for 4 government ministries, with ₹1.5L+ in grants. CSIC Top 4 and 30+ hackathon finals. Now, Statathon and Cognizant: Runner-up among 8,000+ projects. ₹1 lakh grant from the Government of India. Agentic AI and DevOps intern at Cognizant. Working on SLMs and DeepAgents. Next: Agentic AI on cloud-native DevOps, then a full-time AI/ML or full-stack role." /></picture>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
@@ -103,7 +103,7 @@
 
 ## Achievements
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/awards-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/awards.svg" width="100%" alt="Team DYNAMITE: 5 wins, 30+ finals. Five gold trophies on one shelf. KHACK, Winner. Fintech track, with Kanakku. Out of 3,000 teams. Trophy: a large rupee coin on a plinth. Statathon, Runner-up. AICTE and MoSPI, Govt of India. ₹1 lakh grant, 8,000+ projects. Trophy: a rising bar chart. CSIC 1.0, 4th in India. DSCI and MeitY, Govt of India. ₹50,000, 5,000+ entries. Trophy: a shield with a keyhole. Hack-A-Thon 1.0, 2nd place. St. Peter&#x27;s Engg. College, Hyderabad. ₹30,000, 2,000+ entries. Trophy: a pair of code brackets. HackSetu 1.0, 2nd place. Amity University, MP. ₹20,000, 1,000+ entries. Trophy: a suspension bridge. Finals: CYBERHACKATHON v4, Top 20 of 800+; SUVIDHA 2026, Top 50." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/awards-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/awards.svg" width="100%" alt="Team DYNAMITE: 5 wins, 30+ finals. Five gold trophies on one shelf. Statathon, Runner-up. AICTE and MoSPI, Govt of India. ₹1 lakh grant, 8,000+ projects. Trophy: a large rising bar chart on a stepped plinth. CSIC 1.0, 4th in India. DSCI and MeitY, Govt of India. ₹50,000, 5,000+ entries. Trophy: a shield with a keyhole. KHACK, Winner. Fintech track, with Kanakku. Out of 3,000 teams. Trophy: a rupee coin. Hack-A-Thon 1.0, 2nd place. St. Peter&#x27;s Engg. College, Hyderabad. ₹30,000, 2,000+ entries. Trophy: a pair of code brackets. HackSetu 1.0, 2nd place. Amity University, MP. ₹20,000, 1,000+ entries. Trophy: a suspension bridge. Finals: CYBERHACKATHON v4, Top 20 of 800+; SUVIDHA 2026, Top 50." /></picture>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
@@ -114,35 +114,7 @@
 
 ## Connect
 
-<div align="center">
-
-<sub>Let's build something. Reach out through any of these.</sub>
-
-<br/><br/>
-
-<table align="center"><tr>
-<td align="center"><a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/" aria-label="LinkedIn"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/social-linkedin.gif" width="100" alt="LinkedIn"></a></td>
-<td align="center"><a href="https://instagram.com/syl._.star" aria-label="Instagram"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/social-instagram.gif" width="100" alt="Instagram"></a></td>
-<td align="center"><a href="mailto:sylesh1125@gmail.com" aria-label="Email"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/social-email.gif" width="100" alt="Email"></a></td>
-<td align="center"><a href="https://github.com/SYLESH-1125" aria-label="GitHub"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/social-github.gif" width="100" alt="GitHub"></a></td>
-</tr></table>
-
-<br/>
-
-<table align="center"><tr>
-<td align="center"><a href="mailto:sylesh1125@gmail.com"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/email-address.svg" alt="Email" /></a></td>
-</tr></table>
-
-<br/>
-
-<table align="center" width="100%"><tr>
-<td width="25%" align="center"><a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/linkedin-connect.svg" alt="LinkedIn" /></a></td>
-<td width="25%" align="center"><a href="mailto:sylesh1125@gmail.com"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/email-reach-out.svg" alt="Email" /></a></td>
-<td width="25%" align="center"><a href="https://github.com/SYLESH-1125"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/github-profile.svg" alt="GitHub" /></a></td>
-<td width="25%" align="center"><a href="https://instagram.com/syl._.star"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/instagram-profile.svg" alt="Instagram" /></a></td>
-</tr></table>
-
-</div>
+<div align="center"><a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/connect-linkedin-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/connect-linkedin.svg" width="50%" align="top" alt="LinkedIn: Sylesh Pavendan"></picture></a><a href="https://github.com/SYLESH-1125"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/connect-github-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/connect-github.svg" width="50%" align="top" alt="GitHub: SYLESH-1125"></picture></a><a href="mailto:sylesh1125@gmail.com"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/connect-email-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/connect-email.svg" width="50%" align="top" alt="Email: sylesh1125@gmail.com"></picture></a><a href="https://instagram.com/syl._.star"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/connect-instagram-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/connect-instagram.svg" width="50%" align="top" alt="Instagram: syl._.star"></picture></a></div>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
@@ -155,34 +127,28 @@
 
 <div align="left">
 
-A 3D-printable model of my contribution history, built by the official <code>gh-skyline</code> CLI from the real GitHub contributions API — each tower is a month, each height is how much I shipped.
-
-<br/>
-
 <table align="left" width="100%">
 <tr><td colspan="3" align="center">
 <a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2026.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2026.svg" width="100%" alt="SYLESH-1125 contribution skyline 2026"></a>
-<p><b>2026 <sub>(live)</sub></b></p>
+<p><b>2026</b></p>
 </td></tr>
 <tr>
 <td width="33%" align="center"><a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2024.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2024.svg" width="100%" alt="SYLESH-1125 contribution skyline 2024"></a><p><b>2024</b></p></td>
 <td width="33%" align="center"><a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2025.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2025.svg" width="100%" alt="SYLESH-1125 contribution skyline 2025"></a><p><b>2025</b></p></td>
-<td width="33%" align="center"><a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2026.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2026.svg" width="100%" alt="SYLESH-1125 contribution skyline 2026 live"></a><p><b>2026 <sub>(live)</sub></b></p></td>
+<td width="33%" align="center"><a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2026.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2026.svg" width="100%" alt="SYLESH-1125 contribution skyline 2026 live"></a><p><b>2026</b></p></td>
 </tr>
 </table>
 
 <br/>
 
 <table align="left"><tr>
-<td align="left"><b>📐 Spin a 3D model:</b>&nbsp;
+<td align="left">
 <a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2024.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/stl-2024.svg" alt="2024 STL" /></a>
 <a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2025.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/stl-2025.svg" alt="2025 STL" /></a>
 <a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2026.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/stl-2026-live.svg" alt="2026 STL live" /></a></td>
 </tr></table>
 
 <br/>
-<sub>Click a tile to open GitHub's native 3D viewer — spin it, zoom it, download the .stl to 3D print. Regenerated nightly by <code>.github/workflows/metrics-visuals.yml</code>.</sub>
-
 </div>
 
 <br/>
@@ -196,10 +162,6 @@ A 3D-printable model of my contribution history, built by the official <code>gh-
 
 <br/><br/>
 
-<a href="#top"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/back-to-top.svg" alt="Back to top" /></a>
-
 </div>
 
-<a href="#top">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,100:0A0A0B&height=180&section=footer&text=Thanks%20for%20visiting!&fontSize=38&fontColor=0A0A0B&animation=twinkling&fontAlignY=70&desc=Let's%20build%20something%20great%20together&descAlignY=92&descSize=14&descColor=17171A" width="100%" alt="Thanks for visiting" />
-</a>
+<a href="#top"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/thor-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/thor-still.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/thor-phone.webp"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/thor.webp" width="100%" alt="My contribution graph as gold blocks with a hammer engraved SYLESH in front of it. The hammer lifts off, lightning strikes, it comes down and the blocks jump. Text: Bring me the merge conflicts! Then: Part of the journey is the end. Sylesh will return with more commits. Back to top." /></picture></a>
