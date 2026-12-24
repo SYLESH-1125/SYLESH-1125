@@ -129,13 +129,13 @@
 
 <table align="left" width="100%">
 <tr><td colspan="3" align="center">
-<a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2026.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2026.svg" width="100%" alt="SYLESH-1125 contribution skyline 2026"></a>
+<a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2026.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/metrics-output/skyline-2026.svg" width="100%" alt="SYLESH-1125 contribution skyline 2026"></a>
 <p><b>2026</b></p>
 </td></tr>
 <tr>
 <td width="33%" align="center"><a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2024.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2024.svg" width="100%" alt="SYLESH-1125 contribution skyline 2024"></a><p><b>2024</b></p></td>
 <td width="33%" align="center"><a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2025.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2025.svg" width="100%" alt="SYLESH-1125 contribution skyline 2025"></a><p><b>2025</b></p></td>
-<td width="33%" align="center"><a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2026.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skyline-2026.svg" width="100%" alt="SYLESH-1125 contribution skyline 2026 live"></a><p><b>2026</b></p></td>
+<td width="33%" align="center"><a href="https://github.com/SYLESH-1125/SYLESH-1125/blob/metrics-output/skyline-2026.stl"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/metrics-output/skyline-2026.svg" width="100%" alt="SYLESH-1125 contribution skyline 2026 live"></a><p><b>2026</b></p></td>
 </tr>
 </table>
 
