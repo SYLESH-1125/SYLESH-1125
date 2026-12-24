@@ -20,27 +20,27 @@
 
 <!-- Set width only on this image: width plus height makes GitHub paint a grey box behind it. -->
 <p align="center">
-<a href="https://github.com/SYLESH-1125"><img src="assets/github-claude.svg" width="190" alt="GitHub mark set inside the Claude spark" /></a>
+<a href="https://github.com/SYLESH-1125"><img src="assets/github-claude-pin.png" width="190" alt="Enamel pin of the GitHub mark with the Claude spark pinned to its edge" /></a>
 </p>
-
-<p align="center">
-<img src="assets/flow.svg" width="100%" alt="5x hack winner. Cognizant intern. Azure and AWS AI and cloud certified. 2x Government of India funded. LeetCode Knight." />
-</p>
-
-<p align="center">
-<a href="mailto:sylesh1125@gmail.com"><img src="assets/links/email.svg" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/"><img src="assets/links/linkedin.svg" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/SYLESH_/"><img src="assets/links/leetcode.svg" alt="LeetCode" /></a>
-<br/>
-<img src="assets/counters/profile-views.svg" alt="Profile views" />
-<a href="https://github.com/SYLESH-1125?tab=followers"><img src="assets/counters/followers.svg" alt="Followers" /></a>
-<a href="https://github.com/SYLESH-1125?tab=repositories"><img src="assets/counters/projects.svg" alt="35+ projects" /></a>
-</p>
-
-<!-- Counts each visit; .github/workflows/profile-views.yml copies the total into the badge above. -->
-<img src="https://komarev.com/ghpvc/?username=SYLESH-1125&style=pixel" alt="" />
 
 </div>
+
+<pre>
+<b>$ whoami</b>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/typing-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/typing-light.svg" width="100%" align="top" alt="5x hack winner. Cognizant intern. Azure and AWS AI and cloud certified. 2 times Government of India funded. LeetCode Knight."></picture>
+<b>$ git remote</b>
+<a href="mailto:sylesh1125@gmail.com">email</a>
+<a href="https://leetcode.com/u/SYLESH_/">leetcode</a>
+<a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/">linkedin</a>
+
+<b>$ netstat -s</b>
+  232 views
+   34 <a href="https://github.com/SYLESH-1125?tab=followers">followers</a>
+  35+ <a href="https://github.com/SYLESH-1125?tab=repositories">projects</a>
+</pre>
+
+<!-- Counts each visit; .github/workflows/profile-views.yml writes the totals into the block above. -->
+<img src="https://komarev.com/ghpvc/?username=SYLESH-1125&style=pixel" alt="" />
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
@@ -48,39 +48,16 @@
 
 <!-- ░░░░░░░░░░░░░░░░░░  2 · ABOUT  ░░░░░░░░░░░░░░░░░░ -->
 <a id="about"></a>
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/headers/about.svg" width="100%" alt="" />
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/clone-motto-typing.svg" width="100%" alt="Rotating motto ticker — curious, stubborn, useful before clever" />
-</div>
+## About
 
-<br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/quotes-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/quotes-light.svg" width="100%" alt="Rotating developer quotes, starting with: Localhost loved you. Production will not."></picture>
 
-<div align="center">
-<a href="https://github.com/SYLESH-1125">
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/clone-about-hero.svg?v=cooking" width="100%" alt="Sylesh Pavendan — editorial profile banner, currently cooking four active builds" />
-</a>
-</div>
+<a href="https://github.com/SYLESH-1125"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/about-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/about.svg" width="100%" alt="Now cooking, from Chennai, India: BharatStat turns raw datasets into audit-ready reports. Cyber Forensics does tamper-evident logs and anomaly detection. Kanakku gives informal workers one provable income record. Agent Management System turns a Teams message into a build after human approval. 5 hack wins leading Team DYNAMITE, CGPA 9.1/10 in B.E. CSE at CIT, LeetCode Knight in the top 4.39% globally."></picture></a>
+
+<picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone-dark.svg"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-light.svg" width="100%" alt="A Python session. Sylesh Pavendan, full-stack and agentic AI developer. Started with college projects, now building AI solutions for government ministries, real-world use and national hackathons. B.E. CSE at Chennai Institute of Technology, CGPA 9.1/10. Agentic AI and DevOps intern at Cognizant, April to September 2026. LeetCode Knight, 1000+ solved, top 4.39%. Leads Team DYNAMITE, 30+ hackathon finals, 5 wins including Statathon, CSIC and MP Hyderabad. Prize money: MoSPI 1 lakh rupees, CSIC 50 thousand rupees. me.give_up() raises an error: did you mean rise_up? me.rise_up() prints: Trial. Error. Fail. Bounce back. Win."></picture>
 
 <br/>
-
-<div align="left">
-
-Hi, I'm **Sylesh Pavendan**, a Computer Science Engineering student at **Chennai Institute of Technology** and a **full-stack and agentic AI developer** passionate about building technology that creates real-world impact.
-
-What started as building college projects has evolved into developing AI-driven solutions for **Government Ministries**, national hackathons, and real-world applications.
-
-**Team DYNAMITE Lead** — led the team to **30+ hackathon finals** and **6 national wins** across Statathon, CSIC, MP Hyderabad, and more.
-
-</div>
-
-<br/>
-
-<div align="center">
-<sub>Python coding animation — a live look at how I'd describe myself in code</sub>
-<br/><br/>
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/python-terminal-premium.svg" width="100%" alt="Animated terminal typing out a Python bio class for Sylesh Pavendan, looping" />
-</div>
 
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/headers/experience.svg" width="100%" alt="" />
 
@@ -263,7 +240,7 @@ A 3D-printable model of my contribution history, built by the official <code>gh-
 <td width="200" align="center" valign="middle"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/trophy-3d.svg" width="180" alt="5x National Hackathon Winner trophy" /></td>
 <td align="left" valign="middle">
 <b>5× National Hackathon Winner</b><br/>
-<b>Team DYNAMITE Lead</b> — led the team to <b>30+ hackathon finals</b> and <b>6 national wins</b><br/>
+<b>Team DYNAMITE Lead</b> — led the team to <b>30+ hackathon finals</b> and <b>5 national wins</b><br/>
 <sub>Statathon · CSIC Top 4 · MP Hyderabad · CYBERHACKATHON · SUVIDHA</sub>
 </td>
 </tr></table>

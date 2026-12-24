@@ -1,4 +1,4 @@
-"""Write the current profile view and follower counts into assets/counters/*.svg."""
+"""Write the current profile view and follower counts into the terminal block in README.md."""
 import json
 import os
 import re
@@ -29,13 +29,16 @@ def followers():
 
 
 def write(name, value):
-    path = Path("assets/counters") / f"{name}.svg"
-    svg, changed = re.subn(r'(<text id="count"[^>]*>)[^<]*', rf"\g<1>{value}", path.read_text(encoding="utf-8"))
+    path = Path("README.md")
+    text = path.read_bytes().decode("utf-8")
+    # a line such as "  232 views" or "   34 <a href=...>followers</a>"
+    line = re.compile(rf"^ *[\d,]+ (?=(?:<a [^>]*>)?{name}(?:</a>)?\r?$)", re.M)
+    text, changed = line.subn(f"{value:>5} ", text)
     if changed != 1:
-        raise SystemExit(f"count text not found in {path}")
-    path.write_text(svg, encoding="utf-8")
+        raise SystemExit(f"expected one {name} line in {path}, found {changed}")
+    path.write_bytes(text.encode("utf-8"))
     print(f"{name}: {value}")
 
 
-write("profile-views", views())
+write("views", views())
 write("followers", followers())
