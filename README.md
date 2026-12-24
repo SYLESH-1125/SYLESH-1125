@@ -20,7 +20,7 @@
 
 <!-- Set width only on this image: width plus height makes GitHub paint a grey box behind it. -->
 <p align="center">
-<a href="https://github.com/SYLESH-1125"><img src="assets/github-claude-pin.png" width="190" alt="Enamel pin of the GitHub mark with the Claude spark pinned to its edge" /></a>
+<a href="https://github.com/SYLESH-1125"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/github-claude-pin.png"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/github-claude-pin.webp" width="220" alt="Enamel pin of the GitHub mark; the Claude spark pinned to its edge lifts, spins and snaps back" /></picture></a>
 </p>
 
 </div>
@@ -28,16 +28,17 @@
 <pre>
 <b>$ whoami</b>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/typing-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/typing-light.svg" width="100%" align="top" alt="5x hack winner. Cognizant intern. Azure and AWS AI and cloud certified. 2 times Government of India funded. LeetCode Knight."></picture>
-<b>$ git remote</b>
-<a href="mailto:sylesh1125@gmail.com">email</a>
-<a href="https://leetcode.com/u/SYLESH_/">leetcode</a>
-<a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/">linkedin</a>
-
 <b>$ netstat -s</b>
   266 views
    34 <a href="https://github.com/SYLESH-1125?tab=followers">followers</a>
   35+ <a href="https://github.com/SYLESH-1125?tab=repositories">projects</a>
 </pre>
+
+<p align="center">
+<a href="mailto:sylesh1125@gmail.com"><img src="assets/keys/email.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sylesh-pavendan-361a69328/"><img src="assets/keys/linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/SYLESH_/"><img src="assets/keys/leetcode.svg" alt="LeetCode" /></a>
+</p>
 
 <!-- Counts each visit; .github/workflows/profile-views.yml writes the totals into the block above. -->
 <img src="https://komarev.com/ghpvc/?username=SYLESH-1125&style=pixel" alt="" />
@@ -55,52 +56,7 @@
 
 <a href="https://github.com/SYLESH-1125"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/about-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/about.svg" width="100%" alt="Now cooking, from Chennai, India: BharatStat turns raw datasets into audit-ready reports. Cyber Forensics does tamper-evident logs and anomaly detection. Kanakku gives informal workers one provable income record. Agent Management System turns a Teams message into a build after human approval. 5 hack wins leading Team DYNAMITE, CGPA 9.1/10 in B.E. CSE at CIT, LeetCode Knight in the top 4.39% globally."></picture></a>
 
-<picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone-dark.svg"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-dark.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-light.svg" width="100%" alt="A Python session. Sylesh Pavendan, full-stack and agentic AI developer. Started with college projects, now building AI solutions for government ministries, real-world use and national hackathons. B.E. CSE at Chennai Institute of Technology, CGPA 9.1/10. Agentic AI and DevOps intern at Cognizant, April to September 2026. LeetCode Knight, 1000+ solved, top 4.39%. Leads Team DYNAMITE, 30+ hackathon finals, 5 wins including Statathon, CSIC and MP Hyderabad. Prize money: MoSPI 1 lakh rupees, CSIC 50 thousand rupees. me.give_up() raises an error: did you mean rise_up? me.rise_up() prints: Trial. Error. Fail. Bounce back. Win."></picture>
-
-<br/>
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
-<br/>
-
-<!-- ░░░░░░░░░░░░░░░░░░  3 · NOW COOKING  ░░░░░░░░░░░░░░░░░░ -->
-<a id="now-building"></a>
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/headers/now-cooking.svg" width="100%" alt="Now Cooking — active builds" />
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/clone-current-focus.svg?v=bharatstat" width="100%" alt="Six current-focus tiles: Agentic AI at Cognizant, AI Forensic Platform, CrimeGPT, BharatStat, EDUMITE, and Competitive Programming, each with tags and a live status badge" />
-</div>
-
-<br/>
-
-<table align="left" width="100%"><colgroup><col width="300"/><col/></colgroup><tr>
-<td align="left" valign="middle" width="300">🟢&nbsp; <a href="https://github.com/SYLESH-1125/csic-backend"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/ai-forensic-platform.svg" alt="csic-backend" /></a></td>
-<td align="left">JIT tokens, DuckDB analytics, GDPR-safe anomaly detection</td>
-</tr><tr>
-<td align="left" valign="middle">🟢&nbsp; <a href="https://github.com/SYLESH-1125/CRIMEGPT"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/crimegpt-legal.svg" alt="CrimeGPT" /></a></td>
-<td align="left">grounded RAG + OCR + LLMs auto-generating statutory legal documents</td>
-</tr><tr>
-<td align="left" valign="middle">🟡&nbsp; <a href="https://github.com/SYLESH-1125/bharatstat"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/asi-gen.svg?v=bharatstat" alt="BharatStat" /></a></td>
-<td align="left">multi-agent RAG pipeline for government statistical report generation</td>
-</tr><tr>
-<td align="left" valign="middle">🟡&nbsp; <a href="https://github.com/SYLESH-1125/SYLEDUTECH"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/badges/edumite-syledutech.svg" alt="EDUMITE" /></a></td>
-<td align="left">LLM tutor with NLP intent detection and adaptive study paths</td>
-</tr></table>
-
-<br/>
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
-<br/>
-
-<!-- ░░░░░░░░░░░░░░░░░░  4 · ORBIT TECH STACK  ░░░░░░░░░░░░░░░░░░ -->
-<a id="tech-stack"></a>
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/headers/tech-stack.svg" width="100%" alt="" />
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/clone-about-orbit.svg" width="100%" alt="28 technologies orbiting in active rotation — Python, Java, C++, React, Next.js, TypeScript, FastAPI, Node.js, Flutter, Firebase, MongoDB, Postgres, Redis, AWS, Docker, Kubernetes, GitHub Actions, Nginx, Vercel, Git, Linux, PyTorch, LangChain, RAG, GenAI, Jupyter, Tailwind, CI" />
-
-<br/>
-<sub>Core stack orbiting a central identity — full breakdown in Skill Cards below</sub>
-
-</div>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/bio.svg" width="100%" alt="Python bio. Full-stack and agentic AI developer. B.E. CSE at Chennai Institute of Technology, CGPA 9.1/10. Chennai, India. Agentic AI and DevOps internship at Cognizant. Builds AI for government ministries, hackathons and real-world use. Team DYNAMITE lead, 30+ finals, 5 wins including Statathon, CSIC and MP Hyderabad. Prizes: MOSPI 1 lakh rupees, CSIC 50 thousand rupees. LeetCode Knight, 1000+ solved, top 4.39%. Trial. Error. Fail. Bounce back. Win."></picture>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
