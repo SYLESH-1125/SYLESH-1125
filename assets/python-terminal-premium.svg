@@ -42,7 +42,7 @@
   <g clip-path="url(#terminalBody)" font-size="15" fill="#F2F1EC">
     <text x="30" y="68"><tspan fill="#8A8A8F">$</tspan> python bio.py</text>
     <g clip-path="url(#c1)"><text x="30" y="94"><tspan fill="#E8A33D">class</tspan> <tspan fill="#D4AF37">SyleshPavendan</tspan>:</text></g>
-    <g clip-path="url(#c2)"><text x="30" y="118">    role = <tspan fill="#8FD19E">"Agentic AI Developer / Full-Stack Engineer"</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="30" y="118">    role = <tspan fill="#8FD19E">"Full-Stack / Agentic AI Developer"</tspan></text></g>
     <g clip-path="url(#c3)"><text x="30" y="142">    education = <tspan fill="#8FD19E">"B.E. CSE @ CIT, CGPA 9.1/10"</tspan></text></g>
     <g clip-path="url(#c4)"><text x="30" y="166">    currently = <tspan fill="#8FD19E">"Agentic AI &amp; Cloud @ Cognizant"</tspan></text></g>
     <g clip-path="url(#c5)"><text x="30" y="190">    team = <tspan fill="#8FD19E">"Team DYNAMITE Lead · 30+ finals · 6 wins"</tspan></text></g>

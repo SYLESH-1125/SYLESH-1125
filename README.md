@@ -15,7 +15,7 @@
 <div align="center">
 
 <a href="https://github.com/SYLESH-1125">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0B,100:D4AF37&height=260&section=header&text=Sylesh%20Pavendan&fontSize=68&fontColor=F2F1EC&animation=fadeIn&fontAlignY=36&desc=Agentic%20AI%20Developer%20%C2%B7%20Full-Stack%20Engineer%20%C2%B7%20Team%20DYNAMITE&descAlignY=58&descSize=18&descColor=D4AF37" width="100%" alt="Sylesh Pavendan — Agentic AI Developer and Full-Stack Engineer" />
+<img src="assets/hero-name.svg" width="100%" alt="Sylesh Pavendan. Full-stack, agentic AI, Team DYNAMITE" />
 </a>
 
 <p align="center">
@@ -23,10 +23,6 @@
     <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/clone-github-icon.svg" width="140" height="140" alt="GitHub @SYLESH-1125 — color-pulsing brand identifier" />
   </a>
 </p>
-
-<img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/hero-banner.svg" width="100%" alt="Sylesh Pavendan — Full-Stack Developer and AI/ML Engineer, premium hero banner" />
-
-<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&pause=1000&color=D4AF37&center=true&vCenter=true&width=920&height=44&lines=Agentic+AI+Developer+%C2%B7+Building+for+Govt+of+India;4+Ministries+%C2%B7+35%2B+Projects+%C2%B7+Agentic+AI+%26+Cloud;3%C3%97+Hackathon+Winner+%C2%B7+25%2B+Finalist;LeetCode+Knight+%E2%80%94+Top+4.39%25+Globally" alt="Animated rotating subtitle" />
 
@@ -92,7 +88,7 @@
 
 <div align="left">
 
-Hi, I'm **Sylesh Pavendan**, a Computer Science Engineering student at **Chennai Institute of Technology** and an **Agentic AI Developer & Full-Stack Engineer** passionate about building technology that creates real-world impact.
+Hi, I'm **Sylesh Pavendan**, a Computer Science Engineering student at **Chennai Institute of Technology** and a **full-stack and agentic AI developer** passionate about building technology that creates real-world impact.
 
 What started as building college projects has evolved into developing AI-driven solutions for **Government Ministries**, national hackathons, and real-world applications.
 
