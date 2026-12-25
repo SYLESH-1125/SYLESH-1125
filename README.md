@@ -81,8 +81,6 @@
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skill-atlas-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/skill-atlas.svg" width="100%" alt="A black enamel and gold brain that maps skills to its regions, each skill with its logo or a small icon. Frontal lobe, plans and decides: Agentic AI &amp; GenAI (LangChain, LangGraph, DeepAgents, RAG, LLMs, SLMs, LiteLLM, Model Routing, Langfuse, Microsoft AI Foundry). Parietal lobe, connects the senses: Backend &amp; Frontend (FastAPI, Node.js, Express.js, REST APIs, React.js, Next.js, Flutter, React Native). Occipital lobe, sees: ML, DL &amp; CV (BERT, XGBoost, DBSCAN, SHAP, Transformers, Isolation Forest, OCR, OpenCV). Temporal lobe, remembers: Databases (PostgreSQL, MongoDB, Firebase, Supabase, Redis, Neo4j). Cerebellum, coordinates: DevOps (Docker, Git, AWS, Azure, Azure DevOps, GitHub Actions). Brainstem, keeps everything running: Languages (Python, C++, Java, TypeScript, SQL, Dart)." /></picture>
 
-<sub>Based on the <a href="https://commons.wikimedia.org/wiki/File:Human-brain.SVG">brain drawing</a> by Hugh Guiney, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Resculpted in 3D for this profile and shared under the same licence.</sub>
-
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
 <br/>
@@ -92,7 +90,7 @@
 
 ## Yearly Journey
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/journey-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/journey.svg" width="100%" alt="Yearly journey, from pawn to Knight to King. 2023, Just Python: A clueless state-board student who knew just Python. Had no clue about biology, so chose computer science. Knew CIT was next and started preparing for a great future. 2024, First internship: Joined CIT for B.E. CSE. Scored a 9.65 CGPA that year. Interned at BetShow Technologies. Built a hospital POC for Apollo Hospitals in Flutter and React. Made early full-stack and AI projects. 2025, Team DYNAMITE: Formed the team and won back-to-back hackathons at MP Hyderabad. Full-Stack and AI intern at Reach Skyline. Taught DSA and LeetCode prep at Internzo. 2026, LeetCode Knight: 1000+ problems solved, top 4.39% globally. KHACK fintech track winner out of 3,000 teams. Built for 4 government ministries, with ₹1.5L+ in grants. CSIC Top 4 and 30+ hackathon finals. Now, Statathon and Cognizant: Runner-up among 8,000+ projects. ₹1 lakh grant from the Government of India. Agentic AI and DevOps intern at Cognizant. Working on SLMs and DeepAgents. Next: Agentic AI on cloud-native DevOps, then a full-time AI/ML or full-stack role." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/journey-phone.svg"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/journey.svg" width="100%" alt="Yearly journey, from pawn to Knight to King. 2023, Just Python: A clueless state-board student who knew just Python. Had no clue about biology, so chose computer science. Knew CIT was next and started preparing for a great future. 2024, First internship: Joined CIT for B.E. CSE. Scored a 9.65 CGPA that year. Interned at BetShow Technologies. Built a hospital POC for Apollo Hospitals in Flutter and React. Made early full-stack and AI projects. 2025, Team DYNAMITE: Formed the team and won back-to-back hackathons at MP Hyderabad. Full-Stack and AI intern at Reach Skyline. Taught DSA and LeetCode prep at Internzo. 2026, LeetCode Knight: 1000+ problems solved, top 4.39% globally. KHACK fintech track winner out of 3,000 teams. Built for 4 government ministries, with ₹1.5L+ in grants. CSIC Top 4 and 30+ hackathon finals. Now, Statathon and Cognizant: Runner-up among 8,000+ projects. ₹1 lakh grant from the Government of India. Agentic AI and DevOps intern at Cognizant. Working on SLMs and DeepAgents." /></picture>
 
 <br/>
 <img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/divider.svg" width="100%" alt="" />
@@ -156,12 +154,4 @@
 <br/>
 
 <!-- ░░░░░░░░░░░░░░░░░░  FOOTER  ░░░░░░░░░░░░░░░░░░ -->
-<div align="center">
-
-<sub>Designed and engineered by <b>Sylesh Pavendan</b> · Luxury Black &amp; Royal Gold, v8.4</sub>
-
-<br/><br/>
-
-</div>
-
 <a href="#top"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/thor-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/thor-still.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/thor-phone.webp"><img src="https://raw.githubusercontent.com/SYLESH-1125/SYLESH-1125/main/assets/thor.webp" width="100%" alt="My contribution graph as gold blocks with a hammer engraved SYLESH in front of it. The hammer lifts off, lightning strikes, it comes down and the blocks jump. Text: To me, my AI agents! Then: You will beg for sudo long before I grant it. I am Doom. Back to top." /></picture></a>
